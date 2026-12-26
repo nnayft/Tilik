@@ -1,0 +1,17 @@
+code=23
+name=0.9.9-alpha
+android.file=Tilik-v0.9.9-alpha.apk
+android.size=8714366
+android.sha256=ce71531f9bd070a6955b8b03bbf31d92d33b2e6e84af6afcbdab36d319d69822
+windows.file=Tilik.exe
+windows.size=13799936
+windows.sha256=1898d47560ff80643a180e956a4762558f9ad0c88386371a6208acb15f2ca146
+windows.seal=nJ9wIbt2QbeCO0hZT4kkts63z1WiwQ2w8Ux2m/ZtFlh/7dUTOp47Kdgz05bk9DmxhiEmf4MqL51EL957ePe4qPBicvM9GkKOt4cbxMBX2uPCGAKx1O03CdUBvT2lyLml9DuaHkm2LolcsInygK32a4Sx8c/UmMcliSsP2JxsJab44Pzz0YdWsj775bBby9UYpk1fXb9F9JApNhbabQLvm1FT3mlvGQVEdwQplwbs+xEq/2yezdFMb1bMixbn5TrAIybuDYOby+KN38IbMYVzqdxTDkVtUKIyCT3tWBE5aOwcupZVwFQo/SxKqRWoRe7FiZQ9gTVrVPwvpc4ZCrfx9EMN2RCmMY7D/7MDiaHJ0UsOHGB68bAZvnj7DdEQWHEQsP9RGc1fw7rvmHShb8RCBmlw1YVjD1D3ZEddviSmgkBqMAEcMXuyWUAs8QYsRfNaagwLSTvxCmkMtahIFbvVL5NXHFzBtmfKoydnGbw9wuqqTjQJVoYjBD5Bv1OufoBi
+android.en=check|Your journal is now a private feed
+android.en=check|One camera with stickers and video
+android.en=check|Home, and new pages for your day
+android.id=check|Jurnal sekarang jadi feed pribadi
+android.id=check|Satu kamera, ada stiker dan video
+android.id=check|Beranda, dan halaman baru buat harimu
+windows.en=check|Much lighter while a song plays
+windows.id=check|Jauh lebih ringan pas ada lagu
